@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Growth Strategy Agent - TeraWatt Testing</title>
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="brand">TeraWatt Testing</a>
+      <span class="badge">Growth Agent</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Chat Interface -->
+    <div class="agent-container">
+      <div class="sidebar">
+        <h2>Growth Strategies</h2>
+        <p class="sidebar-desc">Select a strategy to explore, or ask the agent below.</p>
+        <ul class="strategy-list" id="strategyList">
+          <li data-strategy="market-expansion" class="active">
+            <span class="icon">&#9656;</span> Market Expansion
+          </li>
+          <li data-strategy="service-diversification">
+            <span class="icon">&#9656;</span> Service Diversification
+          </li>
+          <li data-strategy="digital-presence">
+            <span class="icon">&#9656;</span> Digital Presence
+          </li>
+          <li data-strategy="partnerships">
+            <span class="icon">&#9656;</span> Strategic Partnerships
+          </li>
+          <li data-strategy="farmer-outreach">
+            <span class="icon">&#9656;</span> Farmer Outreach Program
+          </li>
+          <li data-strategy="govt-compliance">
+            <span class="icon">&#9656;</span> Govt Policy & Compliance
+          </li>
+        </ul>
+
+        <div class="progress-section">
+          <h3>Implementation Progress</h3>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+          </div>
+          <span class="progress-label" id="progressLabel">0 / 0 tasks completed</span>
+        </div>
+      </div>
+
+      <div class="main-panel">
+        <!-- Strategy Detail View -->
+        <div class="strategy-detail" id="strategyDetail">
+          <div class="detail-header">
+            <h2 id="detailTitle">Market Expansion</h2>
+            <span class="status-badge" id="statusBadge">Not Started</span>
+          </div>
+          <div class="detail-body" id="detailBody">
+            <!-- Filled by JS -->
+          </div>
+
+          <div class="action-plan" id="actionPlan">
+            <h3>Action Plan</h3>
+            <div class="tasks" id="taskList">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+
+          <div class="metrics-section" id="metricsSection">
+            <h3>Key Metrics</h3>
+            <div class="metrics-grid" id="metricsGrid">
+              <!-- Filled by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Interface -->
+        <div class="chat-section">
+          <div class="chat-header">
+            <h3>Ask the Growth Agent</h3>
+          </div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="message agent">
+              <div class="message-avatar">GA</div>
+              <div class="message-content">
+                <p>Hello! I'm the TeraWatt Growth Strategy Agent. I can help you plan and implement growth strategies for TeraWatt Testing's renewable energy services.</p>
+                <p>You can select a strategy from the sidebar, or ask me anything about:</p>
+                <ul>
+                  <li>Market expansion into new regions</li>
+                  <li>Service diversification opportunities</li>
+                  <li>Digital marketing & online presence</li>
+                  <li>Partnership strategies with DISCOMs and farmers</li>
+                  <li>Government policy alignment</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="Ask about growth strategies..." />
+            <button id="sendBtn">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="agent.js"></script>
+</body>
+</html>
